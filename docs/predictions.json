@@ -1,9 +1,820 @@
 {
-  "generated_at": "2026-12-03T08:08:17.438400-05:00",
+  "generated_at": "2026-12-04T14:35:19.336018-05:00",
   "season": 2026,
   "dates": [
-    "2026-12-03"
+    "2026-12-04"
   ],
-  "games": [],
-  "note": "No games scheduled."
+  "games": [
+    {
+      "game_id": 401869535,
+      "kickoff_utc": "2026-12-04T23:00:00+00:00",
+      "kickoff_et": "Fri 6:00 PM ET",
+      "week": 14,
+      "home_team": "Liberty",
+      "away_team": "Jacksonville State",
+      "neutral_site": false,
+      "forecast": {
+        "home_points": 28,
+        "away_points": 19,
+        "margin": 8.3,
+        "total": 46.9,
+        "home_win_prob": 0.729
+      },
+      "comps": {
+        "n": 200,
+        "cover_rate": 0.544,
+        "home_cover_by": 13.8,
+        "away_cover_by": 11.9,
+        "home_blowout": 0.495,
+        "away_blowout": 0.02,
+        "cover_n": 193,
+        "over_n": 199,
+        "calibrated_rate": 0.544,
+        "side": "home",
+        "confidence": 0.544,
+        "historical_rate": null,
+        "historical_n": null,
+        "margin_median": 13.0,
+        "margin_p25": 4.0,
+        "margin_p75": 23.0,
+        "total_median": 54.0,
+        "total_p25": 42.8,
+        "total_p75": 66.0,
+        "home_win_rate": 0.85,
+        "over_rate": 0.523,
+        "agreement": 0.85,
+        "price_spread": 3.5
+      },
+      "comp_examples": [
+        {
+          "season": 2017,
+          "week": 13,
+          "home_team": "Mississippi State",
+          "away_team": "Ole Miss",
+          "home_points": 28,
+          "away_points": 31,
+          "margin": -3.0,
+          "home_spread": -14.0,
+          "home_covered": false,
+          "distance": 1.159
+        },
+        {
+          "season": 2023,
+          "week": 13,
+          "home_team": "Louisville",
+          "away_team": "Kentucky",
+          "home_points": 31,
+          "away_points": 38,
+          "margin": -7.0,
+          "home_spread": -7.5,
+          "home_covered": false,
+          "distance": 1.233
+        },
+        {
+          "season": 2022,
+          "week": 12,
+          "home_team": "LSU",
+          "away_team": "UAB",
+          "home_points": 41,
+          "away_points": 10,
+          "margin": 31.0,
+          "home_spread": -15.2,
+          "home_covered": true,
+          "distance": 1.298
+        },
+        {
+          "season": 2020,
+          "week": 16,
+          "home_team": "Wisconsin",
+          "away_team": "Minnesota",
+          "home_points": 20,
+          "away_points": 17,
+          "margin": 3.0,
+          "home_spread": -11.0,
+          "home_covered": false,
+          "distance": 1.335
+        },
+        {
+          "season": 2022,
+          "week": 14,
+          "home_team": "Buffalo",
+          "away_team": "Akron",
+          "home_points": 23,
+          "away_points": 22,
+          "margin": 1.0,
+          "home_spread": -12.0,
+          "home_covered": false,
+          "distance": 1.36
+        }
+      ],
+      "confidence_flags": [],
+      "vs_market": {
+        "margin": -3.2,
+        "total": -3.6
+      },
+      "market_spread": -11.5,
+      "market_total": 50.5,
+      "weather": {
+        "temp_f": 56.6,
+        "wind_mph": 2.9,
+        "precip_in": 0.0,
+        "humidity": 93.0,
+        "is_dome": 0
+      },
+      "weather_text": "57\u00b0F, 3 mph wind",
+      "games_played": 12
+    },
+    {
+      "game_id": 401869546,
+      "kickoff_utc": "2026-12-05T00:00:00+00:00",
+      "kickoff_et": "Fri 7:00 PM ET",
+      "week": 14,
+      "home_team": "Georgia Southern",
+      "away_team": "Louisiana Tech",
+      "neutral_site": false,
+      "forecast": {
+        "home_points": 26,
+        "away_points": 20,
+        "margin": 6.2,
+        "total": 45.2,
+        "home_win_prob": 0.6793
+      },
+      "comps": {
+        "n": 200,
+        "cover_rate": 0.469,
+        "home_cover_by": 14.4,
+        "away_cover_by": 11.0,
+        "home_blowout": 0.29,
+        "away_blowout": 0.125,
+        "cover_n": 196,
+        "over_n": 200,
+        "calibrated_rate": 0.469,
+        "side": "away",
+        "confidence": 0.531,
+        "historical_rate": null,
+        "historical_n": null,
+        "margin_median": 3.0,
+        "margin_p25": -5.0,
+        "margin_p75": 15.0,
+        "total_median": 49.5,
+        "total_p25": 39.0,
+        "total_p75": 59.0,
+        "home_win_rate": 0.625,
+        "over_rate": 0.5,
+        "agreement": 0.625,
+        "price_spread": 2.3
+      },
+      "comp_examples": [
+        {
+          "season": 2023,
+          "week": 10,
+          "home_team": "Bowling Green",
+          "away_team": "Ball State",
+          "home_points": 24,
+          "away_points": 21,
+          "margin": 3.0,
+          "home_spread": -4.5,
+          "home_covered": false,
+          "distance": 1.018
+        },
+        {
+          "season": 2015,
+          "week": 7,
+          "home_team": "Georgia Tech",
+          "away_team": "Pittsburgh",
+          "home_points": 28,
+          "away_points": 31,
+          "margin": -3.0,
+          "home_spread": -3.0,
+          "home_covered": false,
+          "distance": 1.197
+        },
+        {
+          "season": 2019,
+          "week": 17,
+          "home_team": "Washington",
+          "away_team": "Boise State",
+          "home_points": 38,
+          "away_points": 7,
+          "margin": 31.0,
+          "home_spread": -3.5,
+          "home_covered": true,
+          "distance": 1.201
+        },
+        {
+          "season": 2023,
+          "week": 12,
+          "home_team": "Indiana",
+          "away_team": "Michigan State",
+          "home_points": 21,
+          "away_points": 24,
+          "margin": -3.0,
+          "home_spread": -3.5,
+          "home_covered": false,
+          "distance": 1.231
+        },
+        {
+          "season": 2018,
+          "week": 9,
+          "home_team": "Mississippi State",
+          "away_team": "Texas A&M",
+          "home_points": 28,
+          "away_points": 13,
+          "margin": 15.0,
+          "home_spread": -1.0,
+          "home_covered": true,
+          "distance": 1.24
+        }
+      ],
+      "confidence_flags": [],
+      "vs_market": {
+        "margin": 2.9,
+        "total": -5.3
+      },
+      "market_spread": -3.2,
+      "market_total": 50.5,
+      "weather": {
+        "temp_f": 71.8,
+        "wind_mph": 4.0,
+        "precip_in": 0.0,
+        "humidity": 86.0,
+        "is_dome": 0
+      },
+      "weather_text": "72\u00b0F, 4 mph wind",
+      "games_played": 12
+    },
+    {
+      "game_id": 401869542,
+      "kickoff_utc": "2026-12-05T01:00:00+00:00",
+      "kickoff_et": "Fri 8:00 PM ET",
+      "week": 14,
+      "home_team": "Boise State",
+      "away_team": "San Diego State",
+      "neutral_site": false,
+      "forecast": {
+        "home_points": 37,
+        "away_points": 21,
+        "margin": 16.0,
+        "total": 57.5,
+        "home_win_prob": 0.8626
+      },
+      "comps": {
+        "n": 200,
+        "cover_rate": 0.492,
+        "home_cover_by": 14.0,
+        "away_cover_by": 12.8,
+        "home_blowout": 0.55,
+        "away_blowout": 0.025,
+        "cover_n": 197,
+        "over_n": 197,
+        "calibrated_rate": 0.492,
+        "side": "away",
+        "confidence": 0.508,
+        "historical_rate": null,
+        "historical_n": null,
+        "margin_median": 15.5,
+        "margin_p25": 5.8,
+        "margin_p75": 28.2,
+        "total_median": 60.0,
+        "total_p25": 49.0,
+        "total_p75": 72.0,
+        "home_win_rate": 0.865,
+        "over_rate": 0.497,
+        "agreement": 0.865,
+        "price_spread": 3.9
+      },
+      "comp_examples": [
+        {
+          "season": 2023,
+          "week": 9,
+          "home_team": "Texas A&M",
+          "away_team": "South Carolina",
+          "home_points": 30,
+          "away_points": 17,
+          "margin": 13.0,
+          "home_spread": -17.0,
+          "home_covered": false,
+          "distance": 1.372
+        },
+        {
+          "season": 2021,
+          "week": 12,
+          "home_team": "Georgia State",
+          "away_team": "Arkansas State",
+          "home_points": 28,
+          "away_points": 20,
+          "margin": 8.0,
+          "home_spread": -15.5,
+          "home_covered": false,
+          "distance": 1.42
+        },
+        {
+          "season": 2025,
+          "week": 17,
+          "home_team": "Ole Miss",
+          "away_team": "Tulane",
+          "home_points": 41,
+          "away_points": 10,
+          "margin": 31.0,
+          "home_spread": -16.5,
+          "home_covered": true,
+          "distance": 1.678
+        },
+        {
+          "season": 2022,
+          "week": 10,
+          "home_team": "USC",
+          "away_team": "California",
+          "home_points": 41,
+          "away_points": 35,
+          "margin": 6.0,
+          "home_spread": -21.0,
+          "home_covered": false,
+          "distance": 1.697
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "home_team": "Utah",
+          "away_team": "Colorado",
+          "home_points": 53,
+          "away_points": 7,
+          "margin": 46.0,
+          "home_spread": -14.0,
+          "home_covered": true,
+          "distance": 1.705
+        }
+      ],
+      "confidence_flags": [],
+      "vs_market": {
+        "margin": -1.3,
+        "total": 0.0
+      },
+      "market_spread": -17.2,
+      "market_total": 57.5,
+      "weather": {
+        "temp_f": 38.2,
+        "wind_mph": 12.7,
+        "precip_in": 0.0,
+        "humidity": 83.0,
+        "is_dome": 0
+      },
+      "weather_text": "38\u00b0F, 13 mph wind",
+      "games_played": 12
+    },
+    {
+      "game_id": 401869533,
+      "kickoff_utc": "2026-12-05T01:00:00+00:00",
+      "kickoff_et": "Fri 8:00 PM ET",
+      "week": 14,
+      "home_team": "Utah",
+      "away_team": "Texas Tech",
+      "neutral_site": true,
+      "forecast": {
+        "home_points": 28,
+        "away_points": 27,
+        "margin": 1.3,
+        "total": 54.4,
+        "home_win_prob": 0.552
+      },
+      "comps": {
+        "n": 200,
+        "cover_rate": 0.551,
+        "home_cover_by": 13.3,
+        "away_cover_by": 12.5,
+        "home_blowout": 0.3,
+        "away_blowout": 0.145,
+        "cover_n": 198,
+        "over_n": 199,
+        "calibrated_rate": 0.551,
+        "side": "home",
+        "confidence": 0.551,
+        "historical_rate": null,
+        "historical_n": null,
+        "margin_median": 3.0,
+        "margin_p25": -6.2,
+        "margin_p75": 15.0,
+        "total_median": 58.5,
+        "total_p25": 47.0,
+        "total_p75": 66.0,
+        "home_win_rate": 0.59,
+        "over_rate": 0.528,
+        "agreement": 0.59,
+        "price_spread": 3.3
+      },
+      "comp_examples": [
+        {
+          "season": 2015,
+          "week": 17,
+          "home_team": "Louisiana Tech",
+          "away_team": "Arkansas State",
+          "home_points": 47,
+          "away_points": 28,
+          "margin": 19.0,
+          "home_spread": -1.0,
+          "home_covered": true,
+          "distance": 1.23
+        },
+        {
+          "season": 2024,
+          "week": 15,
+          "home_team": "SMU",
+          "away_team": "Clemson",
+          "home_points": 31,
+          "away_points": 34,
+          "margin": -3.0,
+          "home_spread": -2.5,
+          "home_covered": false,
+          "distance": 1.243
+        },
+        {
+          "season": 2017,
+          "week": 6,
+          "home_team": "Syracuse",
+          "away_team": "Pittsburgh",
+          "home_points": 27,
+          "away_points": 24,
+          "margin": 3.0,
+          "home_spread": -3.0,
+          "home_covered": null,
+          "distance": 1.332
+        },
+        {
+          "season": 2025,
+          "week": 15,
+          "home_team": "Virginia",
+          "away_team": "Duke",
+          "home_points": 20,
+          "away_points": 27,
+          "margin": -7.0,
+          "home_spread": -3.5,
+          "home_covered": false,
+          "distance": 1.346
+        },
+        {
+          "season": 2017,
+          "week": 10,
+          "home_team": "Tulane",
+          "away_team": "Cincinnati",
+          "home_points": 16,
+          "away_points": 17,
+          "margin": -1.0,
+          "home_spread": -5.5,
+          "home_covered": false,
+          "distance": 1.425
+        }
+      ],
+      "confidence_flags": [],
+      "vs_market": {
+        "margin": -0.2,
+        "total": -7.3
+      },
+      "market_spread": -1.5,
+      "market_total": 61.8,
+      "weather": {
+        "temp_f": 70.0,
+        "wind_mph": 0.0,
+        "precip_in": 0.0,
+        "humidity": 50.0,
+        "is_dome": 1
+      },
+      "weather_text": "Indoors",
+      "games_played": 12
+    },
+    {
+      "game_id": 401874049,
+      "kickoff_utc": "2026-12-05T02:00:00+00:00",
+      "kickoff_et": "Fri 9:00 PM ET",
+      "week": 14,
+      "home_team": "New Mexico",
+      "away_team": "North Dakota State",
+      "neutral_site": false,
+      "forecast": {
+        "home_points": 28,
+        "away_points": 12,
+        "margin": 15.8,
+        "total": 40.8,
+        "home_win_prob": 0.8601
+      },
+      "comps": {
+        "n": 200,
+        "cover_rate": 0.469,
+        "home_cover_by": 13.1,
+        "away_cover_by": 11.5,
+        "home_blowout": 0.39,
+        "away_blowout": 0.045,
+        "cover_n": 196,
+        "over_n": 198,
+        "calibrated_rate": 0.469,
+        "side": "away",
+        "confidence": 0.531,
+        "historical_rate": null,
+        "historical_n": null,
+        "margin_median": 8.0,
+        "margin_p25": -1.2,
+        "margin_p75": 21.0,
+        "total_median": 44.0,
+        "total_p25": 35.0,
+        "total_p75": 55.0,
+        "home_win_rate": 0.72,
+        "over_rate": 0.475,
+        "agreement": 0.72,
+        "price_spread": 4.4
+      },
+      "comp_examples": [
+        {
+          "season": 2015,
+          "week": 13,
+          "home_team": "Akron",
+          "away_team": "Kent State",
+          "home_points": 20,
+          "away_points": 0,
+          "margin": 20.0,
+          "home_spread": -10.5,
+          "home_covered": true,
+          "distance": 1.752
+        },
+        {
+          "season": 2016,
+          "week": 12,
+          "home_team": "Boston College",
+          "away_team": "UConn",
+          "home_points": 30,
+          "away_points": 0,
+          "margin": 30.0,
+          "home_spread": -8.0,
+          "home_covered": true,
+          "distance": 1.891
+        },
+        {
+          "season": 2015,
+          "week": 11,
+          "home_team": "Ohio",
+          "away_team": "Kent State",
+          "home_points": 27,
+          "away_points": 0,
+          "margin": 27.0,
+          "home_spread": -6.0,
+          "home_covered": true,
+          "distance": 1.894
+        },
+        {
+          "season": 2015,
+          "week": 6,
+          "home_team": "Michigan",
+          "away_team": "Northwestern",
+          "home_points": 38,
+          "away_points": 0,
+          "margin": 38.0,
+          "home_spread": -10.5,
+          "home_covered": true,
+          "distance": 1.942
+        },
+        {
+          "season": 2015,
+          "week": 13,
+          "home_team": "Michigan State",
+          "away_team": "Penn State",
+          "home_points": 55,
+          "away_points": 16,
+          "margin": 39.0,
+          "home_spread": -7.5,
+          "home_covered": true,
+          "distance": 2.034
+        }
+      ],
+      "confidence_flags": [],
+      "vs_market": {
+        "margin": 6.3,
+        "total": 2.5
+      },
+      "market_spread": -9.5,
+      "market_total": 38.2,
+      "weather": {
+        "temp_f": 46.2,
+        "wind_mph": 5.2,
+        "precip_in": 0.0,
+        "humidity": 62.0,
+        "is_dome": 0
+      },
+      "weather_text": "46\u00b0F, 5 mph wind",
+      "games_played": 12
+    }
+  ],
+  "model_metrics": {
+    "n_games": 5398,
+    "margin_mae": 12.741783821914956,
+    "total_mae": 13.203656073948222,
+    "win_logloss": 0.5112004058463836,
+    "win_accuracy": 0.7371248610596517,
+    "win_brier": 0.17215200152418617,
+    "win_ece": 0.016798109980705928,
+    "calibration_table": [
+      {
+        "bin": "(0.0, 0.1]",
+        "predicted": 0.068,
+        "observed": 0.0714,
+        "n": 112
+      },
+      {
+        "bin": "(0.1, 0.2]",
+        "predicted": 0.1537,
+        "observed": 0.1331,
+        "n": 293
+      },
+      {
+        "bin": "(0.2, 0.3]",
+        "predicted": 0.2536,
+        "observed": 0.3,
+        "n": 390
+      },
+      {
+        "bin": "(0.3, 0.4]",
+        "predicted": 0.3545,
+        "observed": 0.3233,
+        "n": 467
+      },
+      {
+        "bin": "(0.4, 0.5]",
+        "predicted": 0.4499,
+        "observed": 0.4475,
+        "n": 619
+      },
+      {
+        "bin": "(0.5, 0.6]",
+        "predicted": 0.5518,
+        "observed": 0.5704,
+        "n": 689
+      },
+      {
+        "bin": "(0.6, 0.7]",
+        "predicted": 0.6477,
+        "observed": 0.6199,
+        "n": 684
+      },
+      {
+        "bin": "(0.7, 0.8]",
+        "predicted": 0.7505,
+        "observed": 0.7778,
+        "n": 567
+      },
+      {
+        "bin": "(0.8, 0.9]",
+        "predicted": 0.8523,
+        "observed": 0.8484,
+        "n": 706
+      },
+      {
+        "bin": "(0.9, 1.0]",
+        "predicted": 0.9563,
+        "observed": 0.9564,
+        "n": 871
+      }
+    ],
+    "market_margin_mae": 12.182869080779945,
+    "model_margin_mae_on_lined": 12.739335907276368,
+    "mae_vs_market": 0.5564668264964236,
+    "ats_n": 5286,
+    "ats_win_pct": 0.4948921679909194,
+    "ats_by_tier": {
+      "Strong": {
+        "threshold": 6.0,
+        "n": 931,
+        "ats_win_pct": 0.4865735767991407
+      },
+      "Lean": {
+        "threshold": 3.5,
+        "n": 2075,
+        "ats_win_pct": 0.48626506024096383
+      },
+      "Slight": {
+        "threshold": 2.0,
+        "n": 3252,
+        "ats_win_pct": 0.5009225092250923
+      }
+    },
+    "breakeven_at_minus_110": 0.5238,
+    "market_total_mae": 12.694697251114412,
+    "model_total_mae_on_lined": 13.199830017302038,
+    "margin_mae_by_season": {
+      "2019": 13.254,
+      "2020": 13.068,
+      "2021": 13.054,
+      "2022": 12.648,
+      "2023": 12.676,
+      "2024": 12.451,
+      "2025": 12.188
+    },
+    "comps_calibration": {
+      "slope": -0.6276972187306376,
+      "intercept": -0.002254742019304479,
+      "n_fitted": 5286,
+      "buckets": [
+        {
+          "lo": 0.4,
+          "hi": 0.45,
+          "n": 857,
+          "predicted": 0.4322155501073418,
+          "realized": 0.514585764294049,
+          "se": 0.017072405881042252
+        },
+        {
+          "lo": 0.45,
+          "hi": 0.5,
+          "n": 2500,
+          "predicted": 0.4762958057568032,
+          "realized": 0.502,
+          "se": 0.009999919999679998
+        },
+        {
+          "lo": 0.5,
+          "hi": 0.55,
+          "n": 1656,
+          "predicted": 0.519053490634413,
+          "realized": 0.5018115942028986,
+          "se": 0.01228674903166726
+        },
+        {
+          "lo": 0.55,
+          "hi": 0.6,
+          "n": 222,
+          "predicted": 0.5627189186833044,
+          "realized": 0.45495495495495497,
+          "se": 0.03342134398643873
+        }
+      ]
+    },
+    "edge_calibration": {
+      "a": 0.1196794415337153,
+      "b": -0.004318345907450765,
+      "intercept": 0.13431331150459067,
+      "n_fitted": 5385,
+      "buckets": [
+        {
+          "lo": 0.0,
+          "hi": 1.5,
+          "n": 1549,
+          "ats": 0.4803098773402195,
+          "se": 0.012694256847896348,
+          "realized_fraction": -0.553656358327232,
+          "mean_edge": 0.7348879812658833
+        },
+        {
+          "lo": 1.5,
+          "hi": 3.0,
+          "n": 1309,
+          "ats": 0.5118411000763942,
+          "se": 0.013815873897165685,
+          "realized_fraction": 0.15883208745002467,
+          "mean_edge": 2.2209000501644565
+        },
+        {
+          "lo": 3.0,
+          "hi": 4.5,
+          "n": 927,
+          "ats": 0.5134843581445523,
+          "se": 0.01641618153753749,
+          "realized_fraction": 0.2581345046614749,
+          "mean_edge": 3.7046991484760396
+        },
+        {
+          "lo": 4.5,
+          "hi": 6.0,
+          "n": 570,
+          "ats": 0.4789473684210526,
+          "se": 0.020924123017259422,
+          "realized_fraction": -0.17659049961647896,
+          "mean_edge": 5.188433535016391
+        },
+        {
+          "lo": 6.0,
+          "hi": 9.0,
+          "n": 612,
+          "ats": 0.4722222222222222,
+          "se": 0.02018008770157719,
+          "realized_fraction": 0.08048027201106721,
+          "mean_edge": 7.217698678519585
+        },
+        {
+          "lo": 9.0,
+          "hi": 13.0,
+          "n": 230,
+          "ats": 0.5130434782608696,
+          "se": 0.03295780356725315,
+          "realized_fraction": 0.1598431161531455,
+          "mean_edge": 10.547026395570027
+        },
+        {
+          "lo": 13.0,
+          "hi": 99.0,
+          "n": 89,
+          "ats": 0.5168539325842697,
+          "se": 0.052969775668224965,
+          "realized_fraction": 0.08548037906941836,
+          "mean_edge": 16.660633924122315
+        }
+      ]
+    }
+  },
+  "api_calls": 9
 }
