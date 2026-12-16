@@ -1,249 +1,130 @@
 {
-  "generated_at": "2026-12-15T23:55:58.294296-05:00",
+  "generated_at": "2026-12-16T15:08:42.578561-05:00",
   "season": 2026,
   "dates": [
-    "2026-12-15"
+    "2026-12-16"
   ],
   "games": [
     {
-      "game_id": 401874403,
-      "kickoff_utc": "2026-12-15T22:30:00+00:00",
-      "kickoff_et": "Tue 5:30 PM ET",
+      "game_id": 401932016,
+      "kickoff_utc": "2026-12-17T00:30:00+00:00",
+      "kickoff_et": "Wed 7:30 PM ET",
       "week": 17,
-      "home_team": "Tulsa",
-      "away_team": "Kennesaw State",
+      "home_team": "Fresno State",
+      "away_team": "South Alabama",
       "neutral_site": true,
       "forecast": {
-        "home_points": 26,
-        "away_points": 22,
-        "margin": 4.4,
-        "total": 47.5,
-        "home_win_prob": 0.6366
+        "home_points": 32,
+        "away_points": 25,
+        "margin": 6.2,
+        "total": 57.1,
+        "home_win_prob": 0.6798
       },
       "comps": {
         "n": 200,
-        "cover_rate": 0.548,
-        "home_cover_by": 11.9,
-        "away_cover_by": 13.2,
-        "home_blowout": 0.315,
-        "away_blowout": 0.115,
+        "cover_rate": 0.497,
+        "home_cover_by": 15.4,
+        "away_cover_by": 12.2,
+        "home_blowout": 0.345,
+        "away_blowout": 0.135,
         "cover_n": 197,
-        "over_n": 197,
-        "calibrated_rate": 0.548,
-        "side": "home",
-        "confidence": 0.548,
-        "historical_rate": null,
-        "historical_n": null,
-        "margin_median": 5.0,
-        "margin_p25": -6.2,
-        "margin_p75": 15.2,
-        "total_median": 51.0,
-        "total_p25": 43.0,
-        "total_p75": 63.2,
-        "home_win_rate": 0.635,
-        "over_rate": 0.437,
-        "agreement": 0.635,
-        "price_spread": 2.6
-      },
-      "comp_examples": [
-        {
-          "season": 2016,
-          "week": 17,
-          "home_team": "Miami",
-          "away_team": "West Virginia",
-          "home_points": 31,
-          "away_points": 14,
-          "margin": 17.0,
-          "home_spread": -3.0,
-          "home_covered": true,
-          "distance": 1.104
-        },
-        {
-          "season": 2016,
-          "week": 17,
-          "home_team": "TCU",
-          "away_team": "Georgia",
-          "home_points": 23,
-          "away_points": 31,
-          "margin": -8.0,
-          "home_spread": -3.0,
-          "home_covered": false,
-          "distance": 1.161
-        },
-        {
-          "season": 2021,
-          "week": 13,
-          "home_team": "Oklahoma State",
-          "away_team": "Oklahoma",
-          "home_points": 37,
-          "away_points": 33,
-          "margin": 4.0,
-          "home_spread": -4.0,
-          "home_covered": null,
-          "distance": 1.189
-        },
-        {
-          "season": 2021,
-          "week": 10,
-          "home_team": "Fresno State",
-          "away_team": "Boise State",
-          "home_points": 14,
-          "away_points": 40,
-          "margin": -26.0,
-          "home_spread": -4.0,
-          "home_covered": false,
-          "distance": 1.217
-        },
-        {
-          "season": 2021,
-          "week": 9,
-          "home_team": "Georgia Tech",
-          "away_team": "Virginia Tech",
-          "home_points": 17,
-          "away_points": 26,
-          "margin": -9.0,
-          "home_spread": -3.5,
-          "home_covered": false,
-          "distance": 1.247
-        }
-      ],
-      "confidence_flags": [
-        "Line moved 3.8 pts since opening"
-      ],
-      "vs_market": {
-        "margin": 0.9,
-        "total": -9.0
-      },
-      "market_spread": -3.5,
-      "market_total": 56.5,
-      "weather": {
-        "temp_f": 48.3,
-        "wind_mph": 9.0,
-        "precip_in": 0.0,
-        "humidity": 42.0,
-        "is_dome": 0
-      },
-      "weather_text": "48\u00b0F, 9 mph wind",
-      "games_played": 12
-    },
-    {
-      "game_id": 401874404,
-      "kickoff_utc": "2026-12-16T02:00:00+00:00",
-      "kickoff_et": "Tue 9:00 PM ET",
-      "week": 17,
-      "home_team": "North Texas",
-      "away_team": "Buffalo",
-      "neutral_site": true,
-      "forecast": {
-        "home_points": 34,
-        "away_points": 22,
-        "margin": 12.2,
-        "total": 55.5,
-        "home_win_prob": 0.805
-      },
-      "comps": {
-        "n": 200,
-        "cover_rate": 0.51,
-        "home_cover_by": 14.3,
-        "away_cover_by": 12.9,
-        "home_blowout": 0.53,
-        "away_blowout": 0.025,
-        "cover_n": 198,
         "over_n": 199,
-        "calibrated_rate": 0.51,
-        "side": "home",
-        "confidence": 0.51,
+        "calibrated_rate": 0.497,
+        "side": "away",
+        "confidence": 0.503,
         "historical_rate": null,
         "historical_n": null,
-        "margin_median": 15.5,
-        "margin_p25": 3.8,
-        "margin_p75": 26.0,
-        "total_median": 57.0,
-        "total_p25": 44.0,
-        "total_p75": 69.0,
-        "home_win_rate": 0.835,
-        "over_rate": 0.462,
-        "agreement": 0.835,
-        "price_spread": 3.8
+        "margin_median": 3.5,
+        "margin_p25": -5.0,
+        "margin_p75": 18.0,
+        "total_median": 60.5,
+        "total_p25": 48.0,
+        "total_p75": 72.2,
+        "home_win_rate": 0.615,
+        "over_rate": 0.523,
+        "agreement": 0.615,
+        "price_spread": 2.8
       },
       "comp_examples": [
-        {
-          "season": 2021,
-          "week": 13,
-          "home_team": "Arkansas",
-          "away_team": "Missouri",
-          "home_points": 34,
-          "away_points": 17,
-          "margin": 17.0,
-          "home_spread": -14.5,
-          "home_covered": true,
-          "distance": 1.54
-        },
-        {
-          "season": 2018,
-          "week": 11,
-          "home_team": "Cincinnati",
-          "away_team": "South Florida",
-          "home_points": 35,
-          "away_points": 23,
-          "margin": 12.0,
-          "home_spread": -14.0,
-          "home_covered": false,
-          "distance": 1.628
-        },
         {
           "season": 2023,
-          "week": 14,
-          "home_team": "Texas",
-          "away_team": "Oklahoma State",
-          "home_points": 49,
+          "week": 12,
+          "home_team": "West Virginia",
+          "away_team": "Cincinnati",
+          "home_points": 42,
           "away_points": 21,
-          "margin": 28.0,
-          "home_spread": -14.5,
+          "margin": 21.0,
+          "home_spread": -5.0,
           "home_covered": true,
-          "distance": 1.63
-        },
-        {
-          "season": 2018,
-          "week": 13,
-          "home_team": "Air Force",
-          "away_team": "Colorado State",
-          "home_points": 27,
-          "away_points": 19,
-          "margin": 8.0,
-          "home_spread": -14.5,
-          "home_covered": false,
-          "distance": 1.643
+          "distance": 1.061
         },
         {
           "season": 2019,
-          "week": 14,
-          "home_team": "Liberty",
-          "away_team": "New Mexico State",
-          "home_points": 49,
+          "week": 13,
+          "home_team": "Navy",
+          "away_team": "SMU",
+          "home_points": 35,
           "away_points": 28,
-          "margin": 21.0,
-          "home_spread": -14.5,
+          "margin": 7.0,
+          "home_spread": -3.5,
           "home_covered": true,
-          "distance": 1.684
+          "distance": 1.066
+        },
+        {
+          "season": 2023,
+          "week": 11,
+          "home_team": "Kansas",
+          "away_team": "Texas Tech",
+          "home_points": 13,
+          "away_points": 16,
+          "margin": -3.0,
+          "home_spread": -3.5,
+          "home_covered": false,
+          "distance": 1.136
+        },
+        {
+          "season": 2024,
+          "week": 11,
+          "home_team": "Cincinnati",
+          "away_team": "West Virginia",
+          "home_points": 24,
+          "away_points": 31,
+          "margin": -7.0,
+          "home_spread": -5.5,
+          "home_covered": false,
+          "distance": 1.156
+        },
+        {
+          "season": 2022,
+          "week": 13,
+          "home_team": "Ohio",
+          "away_team": "Bowling Green",
+          "home_points": 38,
+          "away_points": 14,
+          "margin": 24.0,
+          "home_spread": -5.5,
+          "home_covered": true,
+          "distance": 1.158
         }
       ],
-      "confidence_flags": [],
+      "confidence_flags": [
+        "No weather available"
+      ],
       "vs_market": {
-        "margin": -1.3,
-        "total": -1.0
+        "margin": 2.9,
+        "total": 1.6
       },
-      "market_spread": -13.5,
-      "market_total": 56.5,
+      "market_spread": -3.2,
+      "market_total": 55.5,
       "weather": {
-        "temp_f": 70.0,
-        "wind_mph": 0.0,
-        "precip_in": 0.0,
-        "humidity": 50.0,
-        "is_dome": 1
+        "temp_f": null,
+        "wind_mph": null,
+        "precip_in": null,
+        "humidity": null,
+        "is_dome": 0
       },
-      "weather_text": "Indoors",
-      "games_played": 13
+      "weather_text": "Weather unavailable",
+      "games_played": 12
     }
   ],
   "model_metrics": {
